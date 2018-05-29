@@ -11,8 +11,8 @@ A new [Crossfilter Organization](https://github.com/crossfilter) has been create
 ## Resources
 
 * [Introduction](http://square.github.com/crossfilter/)
-* [API Reference](/square/crossfilter/wiki/API-Reference)
-* [Release Notes](/square/crossfilter/releases)
+* [API Reference](/JasonDreamLiu/crossfilter/wiki/API-Reference)
+* [Release Notes](/JasonDreamLiu/crossfilter/releases)
 * [Support](http://stackoverflow.com/questions/tagged/crossfilter)
 
 ## Contributing
